@@ -1,1046 +1,325 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, minimum-scale=1.0">
-  <meta name="description" content="Portfolio of Phemelo Sebopelo - Data Analyst specializing in Python, SQL, and Data Visualization">
-  <meta name="theme-color" content="#2563eb">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <meta name="description" content="Portfolio of Phemelo Sebopelo - Aspiring Data Analyst specializing in Python, SQL, and Data Visualization" />
-  <link rel="icon" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"></noscript>
-  <title>Phemelo Sebopelo — Portfolio</title>
-  <style>
-    /* Critical CSS for initial load */
-    body { opacity: 0; transition: opacity 0.3s ease-in; }
-    body.loaded { opacity: 1; }
-    
-    /* Modal Styles */
-    .modal {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 1000;
-      opacity: 0;
-      visibility: hidden;
-      transition: opacity 0.3s ease, visibility 0.3s ease;
-    }
-    
-    .modal[aria-hidden="false"] {
-      opacity: 1;
-      visibility: visible;
-    }
-    
-    .modal__backdrop {
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background-color: rgba(0, 0, 0, 0.7);
-      cursor: pointer;
-    }
-    
-    .modal__panel {
-      position: relative;
-      background: #1a1f2e;
-      border-radius: 12px;
-      padding: 2rem;
-      width: 90%;
-      max-width: 700px;
-      max-height: 90vh;
-      overflow-y: auto;
-      box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
-      border: 1px solid rgba(45, 212, 191, 0.2);
-      z-index: 2;
-    }
-    
-    .modal__close {
-      position: absolute;
-      top: 1rem;
-      right: 1rem;
-      background: none;
-      border: none;
-      color: #fff;
-      font-size: 2rem;
-      cursor: pointer;
-      padding: 0.5rem;
-      line-height: 1;
-      opacity: 0.7;
-      transition: opacity 0.2s ease;
-    }
-    
-    .modal__close:hover {
-      opacity: 1;
-    }
-    
-    .modal__title {
-      margin: 0 0 1rem 0;
-      color: #fff;
-      font-size: 1.8rem;
-    }
-    
-    .modal__meta {
-      margin-bottom: 1.5rem;
-    }
-    
-    .modal__tools {
-      display: inline-block;
-      background: rgba(45, 212, 191, 0.15);
-      color: #2dd4bf;
-      padding: 0.4rem 0.8rem;
-      border-radius: 20px;
-      font-size: 0.85rem;
-      font-weight: 500;
-    }
-    
-    .modal__content {
-      color: rgba(255, 255, 255, 0.8);
-      line-height: 1.7;
-      margin-bottom: 2rem;
-    }
-    
-    .modal__repo {
-      margin: 2rem 0 0;
-      text-align: center;
-    }
-    
-    .modal__repo .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-    
-    @media (max-width: 768px) {
-      .modal__panel {
-        width: 95%;
-        padding: 1.5rem;
-      }
-      
-      .modal__title {
-        font-size: 1.5rem;
-        padding-right: 2rem;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phemelo Sebopelo, data professional</title>
+<meta name="description" content="I turn messy data into answers. Pick a question and watch the dots sort themselves out.">
+<meta property="og:title" content="Phemelo Sebopelo">
+<meta property="og:description" content="I turn messy data into answers.">
+<meta name="theme-color" content="#24352e">
+<link rel="icon" href="assets/dots.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--moss:#24352e;--deep:#1a2621;--line:#46604f;--sage:#8fb8a0;--gold:#f0b65a;--milk:#f6f1e4;--soft:#c6d6cc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--moss);color:var(--milk);font:400 1.125rem/1.55 Gabarito,"Trebuchet MS",sans-serif}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+a{color:inherit;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:5px}
+a:hover{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:800;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+
+.top{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.6rem 0}
+.top strong{font-weight:600}
+.top nav{display:flex;gap:1.5rem}
+
+.play{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2.5rem 4rem;padding:2.2rem 0 5rem;align-items:start}
+.play h1{font-size:clamp(2.9rem,5.6vw,4.7rem)}
+.hint{margin:1.4rem 0 1.1rem;color:var(--soft)}
+.asks{display:grid;gap:.15rem;margin-left:-.9rem}
+.asks button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:.85rem;align-items:baseline;padding:.6rem .9rem;font-size:1.25rem;font-weight:500;line-height:1.3;border-radius:999px}
+.asks button::before{content:"";flex:none;width:.72rem;height:.72rem;border-radius:50%;background:var(--sage);translate:0 .02em}
+.asks button:hover{color:var(--gold)}
+.asks button[aria-pressed=true]{background:var(--deep);color:var(--gold)}
+.asks button[aria-pressed=true]::before{background:var(--gold)}
+.asks button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+canvas{display:block;width:100%;height:400px}
+.said{min-height:8.2rem;padding-top:1.1rem}
+.said b{display:block;font-size:1.7rem;font-weight:600;line-height:1.2;text-wrap:balance}
+.said p{color:var(--soft);margin:.45rem 0 .5rem;max-width:60ch}
+.said .row{display:flex;gap:.5rem 1.6rem;flex-wrap:wrap}
+.link{all:unset;cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:5px}
+.link:hover{color:var(--gold)}
+.link:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+
+.story{background:var(--gold);color:var(--deep);padding:4rem 0}
+.story .wrap{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:1.5rem 4rem;align-items:end}
+.story h2{font-size:clamp(2.1rem,4.5vw,3.6rem)}
+.story p{font-size:1.2rem;max-width:44ch}
+
+.pair{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:2rem 4rem;padding:5rem 0}
+.pair h2,.end h2{font-size:clamp(2rem,3.6vw,3rem)}
+.pair .aside{color:var(--soft);margin-top:1rem;max-width:34ch}
+.jobs{list-style:none;margin:0;padding:0;display:grid;gap:2rem}
+.jobs h3{font-size:1.5rem;font-weight:600;line-height:1.2}
+.jobs .when{color:var(--sage)}
+.jobs p:last-child{color:var(--soft);max-width:58ch;margin-top:.25rem}
+
+.more{background:var(--deep)}
+.more details{border-bottom:1px solid var(--line)}
+.more details:first-of-type{border-top:1px solid var(--line)}
+.more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1.5rem;align-items:center;padding:1.05rem 0;font-size:1.35rem;font-weight:500;line-height:1.3}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"";flex:none;width:.85rem;height:.85rem;border-radius:50%;border:3px solid var(--sage)}
+.more summary:hover{color:var(--gold)}
+.more details[open] summary{color:var(--gold)}
+.more details[open] summary::after{background:var(--gold);border-color:var(--gold)}
+.more details p{max-width:62ch;color:var(--soft)}
+.more details img{display:block;width:100%;height:auto;margin:1.2rem 0;border-radius:6px}
+.more details .go{padding-bottom:1.6rem;color:var(--milk)}
+.older{margin-top:2rem;color:var(--soft);max-width:62ch}
+
+.end{padding:5.5rem 0 4.5rem}
+.end p{margin-top:1.2rem;font-size:1.25rem;max-width:44ch;color:var(--soft)}
+.end .mail{display:inline-block;margin-top:1.6rem;font-size:clamp(1.25rem,3.8vw,2.3rem);font-weight:600;overflow-wrap:anywhere}
+
+@media (max-width:860px){
+  .play,.pair,.story .wrap{grid-template-columns:minmax(0,1fr)}
+  .play{padding-bottom:3.5rem;gap:1.6rem}
+  canvas{height:300px}
+  .story,.pair{padding:3.6rem 0}
+}
+@media (min-width:861px) and (max-height:760px){
+  .top{padding:1.1rem 0}
+  .play{padding:.6rem 0 2.5rem}
+  .play h1{font-size:clamp(2.6rem,4.4vw,3.5rem)}
+  .hint{margin:.9rem 0 .6rem}
+  .asks button{padding:.42rem .9rem}
+  canvas{height:315px}
+  .said{padding-top:.6rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <a href="#main-content" class="skip-link" tabindex="0">Skip to main content</a>
-  
-  <header class="hero" role="banner">
-    <div class="container hero-inner">
-      <div class="hero-left">
-        <h1 class="name">Phemelo Sebopelo</h1>
-        <p class="subtitle">BSc IT · Aspiring Data Analyst · Python • SQL • Tableau</p>
-        <p class="lead">I build reproducible data projects and dashboards that turn messy data into clear insights. Focused on SQL, Python, Pandas and visual storytelling.</p>
-        <div class="hero-buttons">
-          <a class="btn primary" href="#projects">
-            <i class="fas fa-code-branch" style="margin-right: 8px;"></i>View Projects
-          </a>
-          <a class="btn accent" href="assets/Phemelo Sebopelo CV.pdf" download="Phemelo_Sebopelo_CV.pdf">
-            <i class="fas fa-download" style="margin-right: 8px;"></i>Download CV
-          </a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/phemelo-sebopelo-a428712b2/" target="_blank" rel="noopener">
-            <i class="fab fa-linkedin-in" style="margin-right: 8px;"></i>LinkedIn
-          </a>
-        </div>
-        
-        <div class="hero-stats" role="region" aria-label="Key Statistics">
-          <div class="stats-row">
-            <div class="stat-card" tabindex="0" role="button" aria-label="15 plus projects">
-              <div class="stat-number" aria-hidden="true">15+</div>
-              <div class="stat-label" aria-hidden="true">Projects</div>
-              <span class="sr-only">15 plus projects</span>
-            </div>
-            <div class="stat-card" tabindex="0" role="button" aria-label="3 years of experience">
-              <div class="stat-number" aria-hidden="true">3</div>
-              <div class="stat-label" aria-hidden="true">Years Experience</div>
-              <span class="sr-only">3 years of experience</span>
-            </div>
-            <div class="stat-card" tabindex="0" role="button" aria-label="5 plus tools">
-              <div class="stat-number" aria-hidden="true">5+</div>
-              <div class="stat-label" aria-hidden="true">Tools</div>
-              <span class="sr-only">5 plus tools</span>
-            </div>
-          </div>
-        </div>
-        <style>
-          /* Debug styles for images */
-          .card {
-            position: relative;
-            overflow: hidden;
-          }
-          
-          /* Rounded corners for project images */
-          .card .project-image {
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-          }
-          
-          .card .project-image:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
-          }
-          
-          .hero-buttons {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-            margin-bottom: 24px;
-          }
-          
-          .hero-stats {
-            width: 100%;
-            margin: 0;
-            max-width: 100%;
-            padding-left: 0;
-          }
-          
-          .stats-row {
-            display: flex;
-            justify-content: flex-start;
-            gap: 20px;
-            flex-wrap: wrap;
-            margin: 0;
-            padding: 0;
-          }
-          .stat-card {
-            background: rgba(7, 20, 40, 0.7);
-            border-radius: 10px;
-            padding: 18px;
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
-            flex: 1;
-            min-width: 140px;
-            max-width: 180px;
-            text-align: center;
-            border: 1px solid rgba(45, 212, 191, 0.15);
-            backdrop-filter: blur(8px);
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-          }
-          .stat-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            border-radius: 10px;
-            padding: 1px;
-            background: linear-gradient(135deg, rgba(45, 212, 191, 0.2), rgba(45, 212, 191, 0.05));
-            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-            -webkit-mask-composite: xor;
-            mask-composite: exclude;
-            pointer-events: none;
-          }
-          .stat-number {
-            font-size: 2.2rem;
-            font-weight: 700;
-            background: linear-gradient(135deg, #2dd4bf, #5eead4);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            margin-bottom: 8px;
-            line-height: 1;
-          }
-          .stat-label {
-            font-size: 0.9rem;
-            color: rgba(255, 255, 255, 0.8);
-            font-weight: 400;
-            letter-spacing: 0.5px;
-          }
-          .stat-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
-            border-color: rgba(45, 212, 191, 0.3);
-          }
-          @media (max-width: 768px) {
-            .hero-buttons {
-              flex-direction: column;
-              gap: 12px;
-            }
-            
-            .hero-buttons .btn {
-              width: 100%;
-              text-align: center;
-              justify-content: center;
-            }
-            
-            .stats-row {
-              flex-direction: column;
-              align-items: flex-start;
-              gap: 16px;
-              max-width: 100%;
-              padding: 0;
-              margin: 0;
-            }
-            
-            .stat-card {
-              width: 100%;
-              max-width: 200px;
-              padding: 16px;
-              margin: 0 auto;
-            }
-            
-            .stat-number {
-              font-size: 1.8rem;
-            }
-          }
-        </style>
-      </div>
-      <div class="hero-right">
-        <div class="avatar" aria-hidden="true">
-          <span>PS</span>
-        </div>
-      </div>
-    </div>
+
+<div class="wrap">
+  <header class="top">
+    <strong>Phemelo Sebopelo</strong>
+    <nav aria-label="Find me">
+      <a href="https://github.com/Phemelocodemode">GitHub</a>
+      <a href="https://www.linkedin.com/in/phemelo-sebopelo-a428712b2/">LinkedIn</a>
+      <a href="mailto:phemelosebopelo14@gmail.com">Email</a>
+    </nav>
   </header>
 
-  <main id="main-content" class="container" role="main">
-    <section id="projects" class="section">
-      <h2><i class="fas fa-project-diagram" style="margin-right: 12px;"></i>Highlighted Projects</h2>
-      <div class="cards">
-        <article class="card" 
-                 data-title="Health Insurance Premiums Dashboard"
-                 data-tools="Tableau, Excel"
-                 data-summary="Interactive dashboard analyzing New York health insurance premiums from 2013-2017. This project visualizes trends, comparisons, and insights from health insurance premium data across different regions and demographics in New York state."
-                 data-repo="https://github.com/Phemelocodemode/health-insurance-premiums-dashboard">
-          <a href="https://github.com/Phemelocodemode/health-insurance-premiums-dashboard" class="card-link" aria-label="View Health Insurance Premiums Dashboard project" target="_blank" rel="noopener"></a>
-          <!-- Debug container for the image -->
-          <div style="background-color: #f0f0f0; border: 1px dashed #ccc; border-radius: 12px; padding: 10px; text-align: center; margin-bottom: 10px;">
-            <img src="assets/Dashboard.PNG" alt="Health Insurance Premiums Dashboard" class="project-image" style="max-width: 100%; max-height: 200px; object-fit: contain; border-radius: 8px; display: block; margin: 0 auto;">
-            <p style="margin: 5px 0 0; font-size: 12px; color: #666;">Dashboard Preview</p>
-          </div>
-          <div class="card-content">
-            <h3>Health Insurance Premiums Dashboard</h3>
-            <p class="muted">Tableau • Excel — Interactive dashboard analyzing NY health insurance premiums (2013-2017).</p>
-            <div class="card-cta">
-              <a href="https://github.com/Phemelocodemode/health-insurance-premiums-dashboard" class="link" aria-label="View repository for Health Insurance Premiums Dashboard" target="_blank" rel="noopener">
-                <i class="fab fa-github" style="margin-right: 6px;"></i>Repo
-              </a> 
-              <a href="#" class="link details-btn" aria-label="View details of Health Insurance Premiums Dashboard">
-                <i class="fas fa-external-link-alt" style="margin-right: 6px;"></i>View Details
-              </a>
-            </div>
-          </div>
-        </article>
-        <article class="card"
-                 data-title="Netflix Data Analysis"
-                 data-tools="Python, Pandas, Matplotlib, Jupyter Notebook"
-                 data-summary="Exploratory data analysis of Netflix's content library, including visualizations of content distribution by genre, release year trends, and content ratings. This project includes data cleaning, analysis, and interactive visualizations to uncover insights about Netflix's catalog."
-                 data-repo="#">
-          <a href="#" class="card-link" aria-label="View Netflix Data Analysis project"></a>
-          <img src="https://source.unsplash.com/random/600x400/?netflix,data,analysis" alt="Netflix data visualization" class="project-image" loading="lazy" width="600" height="400">
-          <div class="card-content">
-            <h3>Netflix Data Analysis</h3>
-          <p class="muted">Python • Pandas • Matplotlib — EDA & visual insights on titles & genres.</p>
-          <div class="card-cta">
-            <a href="https://github.com/Phemelocodemode/netflix-data-analysis" class="link" aria-label="View repository for Netflix Data Analysis" target="_blank" rel="noopener" style="display: inline-flex; align-items: center;">
-              <i class="fab fa-github" style="margin-right: 6px;"></i>Repo
-            </a> 
-            <a href="#" class="link details-btn" aria-label="View details of Netflix Data Analysis">
-              <i class="fas fa-external-link-alt" style="margin-right: 6px;"></i>View Details
-            </a>
-          </div>
-        </div>
-      </article>
-      <article class="card"
-               data-title="South African Crime Data Analysis"
-               data-tools="Python, Pandas, Matplotlib, GeoPandas"
-               data-summary="Comprehensive analysis of crime statistics across South Africa, featuring geospatial visualizations and trend analysis. This project processes official crime data to identify patterns, hotspots, and changes in crime rates over time, with interactive dashboards for exploring different crime categories and regions."
-                 data-repo="#">
-          <a href="#" class="card-link" aria-label="View South African Crime Data Analysis project"></a>
-          <img src="https://source.unsplash.com/random/600x400/?crime,data,analysis,south-africa" alt="Crime data visualization" class="project-image">
-          <div class="card-content">
-            <h3>South African Crime Data Analysis</h3>
-          <p class="muted">Python • CSV pipelines • Visualizations to explore crime trends & categories.</p>
-          <div class="card-cta">
-            <a href="https://github.com/Phemelocodemode/sa-crime-analysis" class="link" aria-label="View repository for South African Crime Data Analysis" target="_blank" rel="noopener" style="display: inline-flex; align-items: center;">
-              <i class="fab fa-github" style="margin-right: 6px;"></i>Repo
-            </a> 
-            <a href="#" class="link details-btn" aria-label="View details of South African Crime Data Analysis">
-              <i class="fas fa-external-link-alt" style="margin-right: 6px;"></i>Details
-            </a>
-          </div>
-          </div>
-        </article>
-        <article class="card"
-                 data-title="Bankruptcy Prediction (ML)"
-                 data-tools="Python, scikit-learn, Pandas, Matplotlib"
-                 data-summary="Machine learning model to predict corporate bankruptcy using financial ratios. Implements Logistic Regression and Random Forest classifiers to analyze company financials and predict bankruptcy risk. Features include data preprocessing, feature engineering, model training, and performance evaluation with metrics like precision, recall, and ROC-AUC."
-                 data-repo="#">
-          <a href="#" class="card-link" aria-label="View Bankruptcy Prediction project"></a>
-          <img src="https://source.unsplash.com/random/600x400/?finance,data,analytics" alt="Financial data visualization" class="project-image" style="max-width: 100%; height: auto; display: block;">
-          <div class="card-content">
-            <h3>Bankruptcy Prediction (ML)</h3>
-          <p class="muted">Python • scikit-learn — Logistic Regression & Random Forest for financial prediction.</p>
-          <div class="card-cta">
-            <a href="https://github.com/Phemelocodemode/bankruptcy-prediction" class="link" aria-label="View repository for Bankruptcy Prediction" target="_blank" rel="noopener" style="display: inline-flex; align-items: center;">
-              <i class="fab fa-github" style="margin-right: 6px;"></i>Repo
-            </a> 
-            <a href="#" class="link details-btn" aria-label="View details of Bankruptcy Prediction">
-              <i class="fas fa-external-link-alt" style="margin-right: 6px;"></i>Details
-            </a>
-          </div>
-          </div>
-        </article>
-        <article class="card"
-                 data-title="Vita-Care Telemedicine"
-                 data-tools="Flask, Python, HTML/CSS, JavaScript"
-                 data-summary="A telemedicine platform connecting patients with healthcare providers through secure video consultations. Features include appointment scheduling, electronic health records, and prescription management. Built with a focus on accessibility and user experience for both patients and healthcare professionals."
-                 data-repo="https://github.com/Phemelocodemode/Vitacare-TeleMedicine">
-          <a href="https://github.com/Phemelocodemode/Vitacare-TeleMedicine" class="card-link" aria-label="View Vita-Care Telemedicine project" target="_blank" rel="noopener"></a>
-          <img src="/assets/Vitacare.jpeg" alt="Vita-Care Telemedicine app interface" class="project-image" style="max-width: 100%; height: auto; display: block;">
-          <div class="card-content">
-            <h3>Vita-Care Telemedicine</h3>
-            <p class="muted">Python • Kivy • Firebase — Mobile app for remote medical consultations and health management.</p>
-            <div class="card-cta">
-              <a href="https://github.com/Phemelocodemode/Vitacare-TeleMedicine" class="link" aria-label="View repository for Vita-Care Telemedicine" target="_blank" rel="noopener" style="display: inline-flex; align-items: center;">
-                <i class="fab fa-github" style="margin-right: 6px;"></i>Repo
-              </a> 
-              <a href="#" class="link details-btn" aria-label="View details of Vita-Care Telemedicine">
-                <i class="fas fa-external-link-alt" style="margin-right: 6px;"></i>Details
-              </a>
-            </div>
-          </div>
-        </article>
+  <main>
+  <section class="play" aria-label="Pick a question">
+    <div>
+      <h1>I turn messy data into answers.</h1>
+      <p class="hint">Pick a question. The dots will sort themselves out.</p>
+      <div class="asks" id="asks">
+        <button type="button" data-q="municipal" aria-pressed="false">Can your municipality pay its bills?</button>
+        <button type="button" data-q="couriers" aria-pressed="false">Which courier is the worst?</button>
+        <button type="button" data-q="bank" aria-pressed="false">Can three rules stop a thief?</button>
+        <button type="button" data-q="shelves" aria-pressed="false">When do shops run out of food?</button>
       </div>
-    </section>
-
-    <section class="section tech">
-      <h2><i class="fas fa-code" style="margin-right: 12px;"></i>Tech Stack</h2>
-      <div class="badges">
-        <span class="badge"><i class="fab fa-python" style="margin-right: 6px;"></i>Python</span>
-        <span class="badge"><i class="fas fa-database" style="margin-right: 6px;"></i>SQL</span>
-        <span class="badge"><i class="fas fa-table" style="margin-right: 6px;"></i>Pandas</span>
-        <span class="badge"><i class="fas fa-calculator" style="margin-right: 6px;"></i>NumPy</span>
-        <span class="badge"><i class="fas fa-chart-line" style="margin-right: 6px;"></i>Matplotlib</span>
-        <span class="badge"><i class="fas fa-chart-pie" style="margin-right: 6px;"></i>Tableau</span>
-        <span class="badge"><i class="fas fa-book" style="margin-right: 6px;"></i>Jupyter</span>
-        <span class="badge"><i class="fas fa-robot" style="margin-right: 6px;"></i>Scikit-learn</span>
-        <span class="badge"><i class="fas fa-file-excel" style="margin-right: 6px;"></i>Microsoft Excel</span>
-        <span class="badge"><i class="fas fa-table" style="margin-right: 6px;"></i>Google Sheets</span>
-      </div>
-    </section>
-
-    <section class="section stats">
-      <h2><i class="fab fa-github" style="margin-right: 12px;"></i>GitHub & Activity</h2>
-      <div class="stats-row">
-        <div class="stat-card">
-          <img 
-            src="https://github-readme-stats.vercel.app/api?username=Phemelocodemode&show_icons=true&theme=tokyonight&hide_border=true" 
-            alt="GitHub stats for Phemelocodemode" 
-            loading="lazy"
-          />
-        </div>
-        <div class="stat-card">
-          <img 
-            src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phemelocodemode&layout=compact&theme=tokyonight&hide_border=true" 
-            alt="Top programming languages used by Phemelocodemode"
-            loading="lazy"
-          />
-        </div>
-      </div>
-    </section>
-
-    <section class="section timeline">
-      <h2><i class="fas fa-graduation-cap" style="margin-right: 12px;"></i>Education & Experience</h2>
-      <div class="timeline-row">
-        <div class="timeline-card">
-          <div class="timeline-date">2023 — 2025</div>
-          <h3>BSc Information Technology</h3>
-          <p class="muted">
-            <i class="fas fa-university" style="margin-right: 8px; color: var(--accent);"></i>
-            Richfield Graduate Institute of Technology — 2023 to 2025
-          </p>
-          <div style="margin-top: 0.5rem; margin-bottom: 0.5rem;">
-            <strong>Core Modules Completed</strong>
-            <ul class="muted" style="margin-top: 0.5rem; padding-left: 1.5rem;">
-              <li>Programming Fundamentals (Python, Java, JavaScript)</li>
-              <li>Web & Mobile App Development</li>
-              <li>Database Design & SQL</li>
-              <li>Information Systems & Business Analysis</li>
-              <li>Networking & Cybersecurity Essentials</li>
-              <li>Software Engineering Principles</li>
-            </ul>
-          </div>
-          <div style="margin-top: 0.5rem;">
-            <strong>Elective / Specialisation Stream</strong>
-            <ul class="muted" style="margin-top: 0.5rem; padding-left: 1.5rem; margin-bottom: 0;">
-              <li>Data Analytics Fundamentals</li>
-              <li>Data Visualization & Reporting</li>
-              <li>Excel & Advanced Productivity Tools</li>
-              <li>Machine Learning Concepts</li>
-            </ul>
-          </div>
-          </ul>
-        </div>
-        <div class="timeline-card">
-          <div class="timeline-date">2025</div>
-          <h3>KATAFRICA Strategic Solutions</h3>
-          <p class="muted">
-            <i class="fas fa-briefcase" style="margin-right: 8px; color: var(--accent);"></i>
-            Work Integrated Learning Placement
-          </p>
-          <ul class="muted" style="margin-top: 0.75rem; padding-left: 1.5rem;">
-            <li>Excel automation for business processes</li>
-            <li>Property inspection form automation</li>
-            <li>Website support and maintenance</li>
-            <li>Data analysis and reporting</li>
-          </ul>
-        </div>
-        <div class="timeline-card">
-          <div class="timeline-date">2025</div>
-          <h3>Sadila Strategic Solutions</h3>
-          <p class="muted">
-            <i class="fas fa-briefcase" style="margin-right: 8px; color: var(--accent);"></i>
-            Data Analytics Work Integrated Learning
-          </p>
-          <ul class="muted" style="margin-top: 0.75rem; padding-left: 1.5rem;">
-            <li>Built Tableau dashboards using company datasets</li>
-            <li>Cleaned and prepared data for calculated fields and KPIs</li>
-            <li>Delivered a dashboard presentation to the team</li>
-            <li>Applied data visualization and storytelling techniques</li>
-            <li>Supported analysts with insights and reporting</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section quote">
-      <blockquote>
-        <i class="fas fa-quote-left" style="color: var(--accent); margin-right: 12px; opacity: 0.5;"></i>
-        Data will talk to you if you're willing to listen.
-        <cite>— Jim Bergeson</cite>
-      </blockquote>
-    </section>
-
-    <section class="section connect">
-      <h2><i class="fas fa-paper-plane" style="margin-right: 12px;"></i>Let's Connect</h2>
-      <div class="connect-row">
-        <a class="contact instagram" href="https://www.instagram.com/pray4phemz/" target="_blank" rel="noopener" aria-label="Connect with me on Instagram">
-          <i class="fab fa-instagram"></i> Instagram
-        </a>
-        <a class="contact tableau" href="https://public.tableau.com/app/profile/phemelo.sebopelo/vizzes" target="_blank" rel="noopener" aria-label="View my Tableau Public visualizations">
-          <i class="fas fa-chart-bar"></i> Tableau Public
-        </a>
-        <a class="contact email" href="#" id="email-button" aria-label="Send me an email">
-          <i class="fas fa-envelope"></i> Email
-        </a>
-        <script>
-          document.getElementById('email-button').addEventListener('click', function(e) {
-            e.preventDefault();
-            window.location.href = 'mailto:phemelosebopelo14@gmail.com?subject=Portfolio%20Inquiry';
-            console.log('Email button clicked');
-          });
-        </script>
-        <a class="contact whatsapp" href="https://wa.me/27633136167" target="_blank" rel="noopener" aria-label="Message me on WhatsApp">
-          <i class="fab fa-whatsapp"></i> WhatsApp
-        </a>
-        <a class="contact linkedin" href="https://www.linkedin.com/in/phemelo-sebopelo-a428712b2/" target="_blank" rel="noopener" aria-label="Connect on LinkedIn">
-          <i class="fab fa-linkedin-in"></i> LinkedIn
-        </a>
-      </div>
-      <p class="strap">"This portfolio isn't just code — it's my story, my brand, and my way of connecting with the world through data and technology."</p>
-      <p class="dev">Developed with <i class="fas fa-heart" style="color: #ff6b6b;"></i> by <strong>Phemelo Sebopelo</strong></p>
-    </section>
+    </div>
+    <div>
+      <canvas id="dots" role="img" aria-label="Scattered dots, waiting for a question"></canvas>
+      <div class="said" id="said" aria-live="polite"></div>
+    </div>
+  </section>
   </main>
+</div>
 
-  <footer class="site-footer" role="contentinfo">
-    <div class="container">
-      <div style="display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 1rem; flex-wrap: wrap;">
-        <a href="https://github.com/Phemelocodemode" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
-        <a href="mailto:your.email@example.com" class="social-link" aria-label="Email Me"><i class="fas fa-envelope"></i></a>
-        <a href="#" class="social-link" aria-label="Download CV"><i class="fas fa-file-download"></i></a>
-        <a href="#" style="color: var(--muted); text-decoration: none; transition: color 0.3s ease;">
-          Projects
-        </a>
-        <span style="color: var(--muted); opacity: 0.5;">•</span>
-        <a href="#" style="color: var(--muted); text-decoration: none; transition: color 0.3s ease;">
-          Blog
-        </a>
-      </div>
-      <small>© 2025 Phemelo Sebopelo — Built with <i class="fas fa-heart" style="color: #ff6b6b;"></i> & <i class="fas fa-coffee"></i></small>
-      <div style="margin-top: 1rem; color: var(--muted); font-size: 0.8rem; opacity: 0.8;">
-        <small>Hosted on GitHub Pages & Netlify</small>
-      </div>
+<section class="story">
+  <div class="wrap">
+    <h2>I walked into an office three times to pitch myself. The third time worked.</h2>
+    <p>That's how I got the job I have now. I work the same way with data: if the number looks wrong, I go back until I know why.</p>
+  </div>
+</section>
+
+<section class="wrap pair">
+  <div>
+    <h2>Where I've worked</h2>
+    <p class="aside">I'm a data professional, going deeper into data engineering.</p>
+    <p class="aside">I use SQL, Python, Microsoft Fabric, Spark SQL, dbt, Databricks, Airflow, Power BI, Tableau and Excel.</p>
+    <p class="aside">I hold a BSc in Information Technology, Google's data analytics and business intelligence certificates, and Azure Data Fundamentals. Power BI (PL-300) is next.</p>
+  </div>
+  <ol class="jobs">
+    <li><h3>A parcel delivery company</h3><p class="when">Junior Data Analyst, since October 2026</p><p>SQL and Zoho Analytics. I build dashboards, check the data every morning and find out why two reports don't match.</p></li>
+    <li><h3>Traficc, insurance</h3><p class="when">Junior Data Analyst, May to September 2026</p><p>Pipelines in Microsoft Fabric and Spark SQL, and Power BI reports for insurance teams in several countries.</p></li>
+    <li><h3>SADILA, consulting</h3><p class="when">Junior Data Analyst Intern, September to December 2025</p><p>Tableau dashboards, and a lot of cleaning up before anyone could trust them.</p></li>
+    <li><h3>KAT Africa, property</h3><p class="when">Data and Operations Intern, August to November 2025</p><p>Turned paper inspection forms into spreadsheets people could use.</p></li>
+  </ol>
+</section>
+
+<section class="more">
+  <div class="wrap pair">
+    <div>
+      <h2>More I've cooked</h2>
+      <p class="aside">Ten industries so far. Open one to see the dashboard. These six use made-up data, so you can look at everything.</p>
     </div>
-  </footer>
-
-  <!-- Project Details Modal -->
-  <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription" hidden>
-    <div class="modal-backdrop"></div>
-    <div class="modal-content">
-      <button class="modal-close" aria-label="Close modal">
-        <i class="fas fa-times"></i>
-      </button>
-      <h2 id="modalTitle" class="modal-title"></h2>
-      <p class="modal-tools"></p>
-      <p id="modalDescription" class="modal-description"></p>
-      <div class="modal-actions">
-        <a href="#" target="_blank" rel="noopener" class="btn outline modal-repo">
-          <i class="fab fa-github" style="margin-right: 8px;"></i>View on GitHub
-        </a>
-      </div>
+    <div>
+      <details><summary>Who is about to leave a phone network?</summary>
+        <p>People who go quiet, compared with their own normal. Calling the 300 on my list finds almost six times as many leavers as calling at random.</p>
+        <img src="assets/work/churn.webp" width="887" height="496" loading="lazy" alt="Power BI report on prepaid customers who are leaving">
+        <p class="go"><a href="https://github.com/Phemelocodemode/prepaid-churn-pipeline">See the prepaid churn project</a></p></details>
+      <details><summary>Which insurance claims need a second look?</summary>
+        <p>Three warning signs catch 79% of the dishonest claims by checking only 11% of all claims.</p>
+        <img src="assets/work/insurance.webp" width="886" height="496" loading="lazy" alt="Power BI report on insurance claims">
+        <p class="go"><a href="https://github.com/Phemelocodemode/insurance-claims-warehouse">See the insurance project</a></p></details>
+      <details><summary>Why does medical aid keep getting more expensive?</summary>
+        <p>Half of the rise is prices. The rest is older or sicker members, and more care.</p>
+        <img src="assets/work/medical.webp" width="886" height="496" loading="lazy" alt="Power BI report on medical scheme costs">
+        <p class="go"><a href="https://github.com/Phemelocodemode/medical-scheme-costs">See the medical scheme project</a></p></details>
+      <details><summary>Can you see a truck breakdown coming?</summary>
+        <p>For brake pumps and turbos, 80% of the time and about a day and a half ahead. The trick is to compare a truck with the other trucks.</p>
+        <img src="assets/work/trucks.webp" width="886" height="496" loading="lazy" alt="Power BI report on mine trucks">
+        <p class="go"><a href="https://github.com/Phemelocodemode/mine-truck-downtime">See the mine truck project</a></p></details>
+      <details><summary>Which cars does the factory have to call back?</summary>
+        <p>3,245 of them, not 30,000. Four bad batches of door seals explain the leaks.</p>
+        <img src="assets/work/cars.webp" width="886" height="496" loading="lazy" alt="Power BI report on a car plant">
+        <p class="go"><a href="https://github.com/Phemelocodemode/car-plant-quality">See the car plant project</a></p></details>
+      <details><summary>What makes people keep a streaming subscription?</summary>
+        <p>Football brings them in. Local drama keeps them.</p>
+        <img src="assets/work/streaming.webp" width="886" height="496" loading="lazy" alt="Power BI report on streaming subscribers">
+        <p class="go"><a href="https://github.com/Phemelocodemode/streaming-subscribers">See the streaming project</a></p></details>
+      <p class="older">Older work: <a href="https://github.com/Phemelocodemode/Mukuru-Case-Study">money sent home with Mukuru</a>, <a href="https://github.com/Phemelocodemode/retail-sales-analysis">retail sales</a>, <a href="https://github.com/Phemelocodemode/HNG-Ride-SQL-Analysis">ride-hailing in SQL</a> and <a href="https://github.com/Phemelocodemode/health-insurance-premiums-dashboard">health insurance in Tableau</a>.</p>
     </div>
   </div>
+</section>
 
-  <script>
-    // Project data
-    const projects = [
-      {
-        id: "netflix",
-        title: "Netflix Data Analysis",
-        tools: "Python, Pandas, Matplotlib, Jupyter",
-        summary: "Cleaned dataset, engineered features, produced visual dashboards exploring top genres, release-year trends, and content duration. Includes reproducible notebooks and a detailed README with insights.",
-        repo: "https://github.com/Phemelocodemode/netflix-data-analysis"
-      },
-      {
-        id: "sa-crime",
-        title: "South African Crime Data Analysis",
-        tools: "Python, CSV pipelines, Pandas, Visualization tools",
-        summary: "Built CSV processing pipelines and created visualizations that explore crime trends and categories across South Africa.",
-        repo: "https://github.com/Phemelocodemode/SA-crime-analysis"
-      },
-      {
-        id: "bankruptcy",
-        title: "Bankruptcy Prediction (ML)",
-        tools: "Python, scikit-learn, Logistic Regression, Random Forest",
-        summary: "Engineered financial features, trained multiple ML models, evaluated performance, and generated insights into bankruptcy prediction for businesses.",
-        repo: "https://github.com/Phemelocodemode/company-bankruptcy-prediction"
-      },
-      {
-        id: "vitacare",
-        title: "VITACARE Telemedicine (Group Project)",
-        tools: "HTML, CSS, UX structure",
-        summary: "Contributed to UI/UX structure, layout, and project documentation for a telemedicine system developed as part of a group project.",
-        repo: "https://github.com/Phemelocodemode/Vitacare-TeleMedicine"
-      }
-    ];
+<footer class="wrap end">
+  <h2>Got a number that looks wrong?</h2>
+  <p>I'd like to see it.</p>
+  <a class="mail" href="mailto:phemelosebopelo14@gmail.com">phemelosebopelo14@gmail.com</a>
+</footer>
 
-    // Add loaded class to body to prevent FOUC
-    document.addEventListener('DOMContentLoaded', function() {
-      document.body.classList.add('loaded');
-      
-      // Initialize modal functionality
-      initModal();
-      
-      // Intersection Observer for scroll animations
-      const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-      };
+<script>
+(() => {
+  const GOLD = '#f0b65a', SAGE = '#8fb8a0', DIM = '#46604f', MILK = '#f6f1e4', SOFT = '#c6d6cc';
+  const GH = 'https://github.com/Phemelocodemode/';
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches && !location.search.includes('motion');
+  const cv = document.getElementById('dots'), cx = cv.getContext('2d'), said = document.getElementById('said');
+  const buttons = [...document.querySelectorAll('#asks button')];
+  const N = 266, FONT = 'Gabarito, "Trebuchet MS", sans-serif';
+  let W = 0, H = 0, now = 'mess', fair = false, labels = [], born = 0;
 
-      const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible', 'fade-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, observerOptions);
+  // Late parcels in every 1,000: as they look, then compared on the same routes.
+  const COURIERS = [['Hadeda', 66, 36], ['Weaver', 53, 46], ['Hoopoe', 46, 53], ['Kingfisher', 42, 61], ['Sunbird', 46, 70]];
+  // Rand lost of every R100 that shoppers want to spend, day 1 to 31.
+  const DAYS = [9, 6, 8, 7, 1, 5, 3, 3, 2, 2, 1, 0, 2, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 2, 1, 8, 10, 12, 10, 4];
 
-      // Observe all sections with the 'section' class
-      document.querySelectorAll('section').forEach(section => {
-        observer.observe(section);
+  let seed = 7;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const dots = Array.from({ length: N }, () => ({ mx: rnd(), my: rnd(), p: rnd() * 6.3, x: 0, y: 0, r: 5, a: 1, c: SAGE, fx: 0, fy: 0, fr: 5, fa: 1, tx: 0, ty: 0, tr: 5, ta: 1, d: 0 }));
+
+  // Each layout gives a list of dots {x, y, r, c} and the labels to write next to them.
+  const layouts = {
+    mess: () => ({ dots: dots.map((d, i) => ({ x: 12 + d.mx * (W - 24), y: 12 + d.my * (H - 24), r: 3.5 + (i % 4), c: i % 6 ? SAGE : GOLD, a: .85 })), labels: [] }),
+    municipal: () => {
+      const cols = W < 460 ? 9 : 13, rows = Math.ceil(129 / cols), gap = W * .07;
+      const s = Math.min((W - gap) / (cols * 2), (H - 44) / rows), y0 = H - 40 - rows * s, out = [];
+      const block = (n, x0, c) => { for (let i = 0; i < n; i++) out.push({ x: x0 + (i % cols + .5) * s, y: y0 + (rows - Math.floor(i / cols) - .5) * s, r: s * .36, c }); };
+      const x1 = (W - gap - cols * 2 * s) / 2, x2 = x1 + cols * s + gap;
+      block(125, x1, GOLD); block(129, x2, SAGE);
+      return { dots: out, labels: [{ x: x1, y: H - 12, t: '125 with under a month', c: GOLD, l: 1 }, { x: x2, y: H - 12, t: '129 with more', c: SOFT, l: 1 }] };
+    },
+    couriers: () => {
+      const per = 5, slot = W / 5, s = Math.min(slot * .72 / per, (H - 64) / 14), out = [], lab = [];
+      COURIERS.forEach(([name, looks, real], k) => {
+        const n = fair ? real : looks, x0 = slot * (k + .5) - per * s / 2;
+        for (let i = 0; i < n; i++) out.push({ x: x0 + (i % per + .5) * s, y: H - 36 - (Math.floor(i / per) + .5) * s, r: s * .37, c: k ? SAGE : GOLD });
+        lab.push({ x: slot * (k + .5), y: H - 10, t: name, c: k ? SOFT : GOLD }, { x: slot * (k + .5), y: H - 46 - Math.ceil(n / per) * s, t: String(n), c: k ? SOFT : GOLD, b: 1 });
       });
-    });
-
-    function initModal() {
-      const modal = document.getElementById('projectModal');
-      const modalTitle = modal.querySelector('.modal-title');
-      const modalTools = modal.querySelector('.modal-tools');
-      const modalDescription = modal.querySelector('.modal-description');
-      const modalRepo = modal.querySelector('.modal-repo');
-      const closeButton = modal.querySelector('.modal-close');
-      const backdrop = modal.querySelector('.modal-backdrop');
-      
-      // Store the element that had focus before the modal was opened
-      let focusedElementBeforeModal = null;
-      
-      // Function to open the modal
-      function openModal(projectId) {
-        const project = projects.find(p => p.id === projectId);
-        if (!project) return;
-        
-        // Update modal content
-        modalTitle.textContent = project.title;
-        modalTools.textContent = project.tools;
-        modalDescription.textContent = project.summary;
-        modalRepo.href = project.repo;
-        
-        // Store current focus
-        focusedElementBeforeModal = document.activeElement;
-        
-        // Show modal
-        modal.hidden = false;
-        document.body.style.overflow = 'hidden';
-        
-        // Set focus to the first focusable element in the modal
-        setTimeout(() => {
-          modal.classList.add('visible');
-          closeButton.focus();
-          
-          // Trap focus inside the modal
-          trapFocus(modal);
-        }, 10);
-      }
-      
-      // Function to close the modal
-      function closeModal() {
-        modal.classList.remove('visible');
-        
-        // Wait for the animation to complete before hiding
-        setTimeout(() => {
-          modal.hidden = true;
-          document.body.style.overflow = '';
-          
-          // Return focus to the element that had it before the modal was opened
-          if (focusedElementBeforeModal) {
-            focusedElementBeforeModal.focus();
-          }
-        }, 250);
-      }
-      
-      // Function to trap focus inside the modal
-      function trapFocus(modal) {
-        const focusableElements = 'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
-        const focusableContent = modal.querySelectorAll(focusableElements);
-        const firstFocusableElement = focusableContent[0];
-        const lastFocusableElement = focusableContent[focusableContent.length - 1];
-        
-        modal.addEventListener('keydown', function(e) {
-          if (e.key !== 'Tab') return;
-          
-          if (e.shiftKey) {
-            if (document.activeElement === firstFocusableElement) {
-              e.preventDefault();
-              lastFocusableElement.focus();
-            }
-          } else {
-            if (document.activeElement === lastFocusableElement) {
-              e.preventDefault();
-              firstFocusableElement.focus();
-            }
-          }
-        });
-      }
-      
-      // Close modal when clicking the close button or backdrop
-      closeButton.addEventListener('click', closeModal);
-      backdrop.addEventListener('click', closeModal);
-      
-      // Close modal with Escape key
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && !modal.hidden) {
-          closeModal();
-        }
-      });
-      
-      // Add click handlers to all "Details" buttons (only for elements with details-btn class)
-      document.querySelectorAll('.details-btn').forEach(button => {
-        button.addEventListener('click', function(e) {
-          e.preventDefault();
-          e.stopPropagation();
-          const card = this.closest('.card');
-          if (card) {
-            openModal(card);
-          }
-        });
-      });
-
-      // Remove any click handlers from Repo buttons to let them work normally
-      document.querySelectorAll('.card-cta .link:first-child').forEach(button => {
-        // Clone the button to remove all event listeners
-        const newButton = button.cloneNode(true);
-        button.parentNode.replaceChild(newButton, button);
-      });
+      return { dots: out, labels: lab };
+    },
+    bank: () => {
+      const s = (H - 16) / 10, x0 = Math.max(0, Math.min(W * .12, W - 10 * s - 150)), out = [];
+      for (let i = 0; i < 100; i++) out.push({ x: x0 + (i % 10 + .5) * s, y: 8 + (9 - Math.floor(i / 10) + .5) * s, r: s * .37, c: i < 77 ? GOLD : DIM });
+      const lx = x0 + 10 * s + 22;
+      return { dots: out, labels: W - lx > 90 ? [{ x: lx, y: 8 + 1.6 * s, t: 'R23 gone', c: SOFT, l: 1 }, { x: lx, y: 8 + 6.4 * s, t: 'R77 caught', c: GOLD, l: 1 }] : [] };
+    },
+    shelves: () => {
+      const slot = W / 31, s = Math.min(slot, (H - 60) / 12), out = [], lab = [];
+      DAYS.forEach((n, k) => { for (let i = 0; i < n; i++) out.push({ x: slot * (k + .5), y: H - 36 - (i + .5) * s, r: s * .39, c: k > 25 || k < 4 ? GOLD : SAGE }); });
+      [1, 8, 15, 22, 29].forEach(d => lab.push({ x: slot * (d - .5), y: H - 10, t: String(d), c: SOFT }));
+      lab.push({ x: slot * 28.5, y: H - 48 - 12 * s, t: 'R12', c: GOLD, b: 1 });
+      return { dots: out, labels: lab };
     }
+  };
 
-    // Function to reorder hero elements for better accessibility
-    function reorderHeroElements() {
-      const heroLeft = document.querySelector('.hero-left');
-      const ctaRow = document.querySelector('.cta-row');
-      const heroStats = document.querySelector('.hero-stats');
-      
-      if (heroLeft && ctaRow && heroStats) {
-        // Only move if not already in the correct position
-        if (heroStats.previousElementSibling !== ctaRow) {
-          heroLeft.insertBefore(ctaRow.nextElementSibling, ctaRow.nextSibling);
-          ctaRow.after(heroStats);
-        }
-      }
+  const answers = {
+    mess: { b: 'Right now, it\'s just a mess.', p: 'Most data starts like this.' },
+    municipal: { b: 'Half of them have less than a month of cash left.', p: 'Each dot is a South African municipality, in 2025. This is real National Treasury data.', u: 'municipal-money', n: 'See the municipal project' },
+    couriers: { b: 'Hadeda looks the worst, with 66 late parcels in every 1,000.', p: 'But is that fair? Hadeda gets far more of the hard routes.', u: 'parcel-delivery', n: 'See the parcel project', x: 'Make it fair' },
+    fair: { b: 'On the same routes, Hadeda is the best of them all.', p: 'Only 36 late in every 1,000. The data is made up, but the trap is real.', u: 'parcel-delivery', n: 'See the parcel project', x: 'Show how it looked' },
+    bank: { b: 'Mostly. Three simple rules catch R77 of every R100 stolen.', p: 'With about four alerts a day. The bank and the thieves are made up.', u: 'bank-transaction-pipeline', n: 'See the bank project' },
+    shelves: { b: 'Right when people get paid, and in grant week.', p: 'On the 29th, shops lose R12 of every R100 people want to spend. Mid-month it\'s about R1. The shops are made up.', u: 'retail-stock-outs', n: 'See the supermarket project' }
+  };
+
+  const el = (tag, props) => Object.assign(document.createElement(tag), props);
+
+  function aim(jump) {
+    const plan = layouts[now](), t = performance.now();
+    // Hand out places from left to right, so the dots cross each other less.
+    const order = dots.map((_, i) => i).sort((a, b) => dots[a].x - dots[b].x);
+    const spots = plan.dots.map((s, i) => [s, i]).sort((a, b) => a[0].x - b[0].x);
+    const used = now === 'mess' ? dots.map((_, i) => i) : order.filter((_, i) => Math.floor(i * spots.length / N) !== Math.floor((i - 1) * spots.length / N) || i === 0).slice(0, spots.length);
+    const taken = new Set(used);
+    dots.forEach(d => { d.fx = d.x; d.fy = d.y; d.fr = d.r; d.fa = d.a; d.d = rnd() * 350; });
+    used.forEach((i, k) => { const s = now === 'mess' ? plan.dots[i] : spots[k][0]; Object.assign(dots[i], { tx: s.x, ty: s.y, tr: s.r, ta: s.a || 1, c: s.c }); });
+    dots.forEach((d, i) => { if (!taken.has(i)) d.ta = 0; });
+    labels = plan.labels; born = jump ? -1e6 : t;
+    if (jump) draw(t);
+  }
+
+  const ease = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+
+  function draw(t) {
+    cx.clearRect(0, 0, W, H);
+    for (const d of dots) {
+      const k = ease(Math.min(1, Math.max(0, (t - born - d.d) / 950)));
+      d.x = d.fx + (d.tx - d.fx) * k; d.y = d.fy + (d.ty - d.fy) * k; d.r = d.fr + (d.tr - d.fr) * k; d.a = d.fa + (d.ta - d.fa) * k;
+      const sway = now === 'mess' && !still ? k * 4 : 0;
+      if (d.a < .01) continue;
+      cx.globalAlpha = d.a; cx.fillStyle = d.c; cx.beginPath();
+      cx.arc(d.x + Math.sin(t / 1400 + d.p) * sway, d.y + Math.cos(t / 1700 + d.p) * sway, d.r, 0, 7); cx.fill();
     }
+    cx.globalAlpha = Math.min(1, Math.max(0, (t - born - 1000) / 300));
+    for (const l of labels) {
+      cx.fillStyle = l.c; cx.textAlign = l.l ? 'left' : 'center';
+      cx.font = (l.b ? '600 22px ' : `500 ${W < 460 ? 14 : 17}px `) + FONT; cx.fillText(l.t, l.x, l.y);
+    }
+    cx.globalAlpha = 1;
+  }
 
-    // Add loaded class to body to prevent FOUC
-    document.addEventListener('DOMContentLoaded', function() {
-      // Initial reorder
-      reorderHeroElements();
-      
-      // Reorder on window resize
-      let resizeTimer;
-      window.addEventListener('resize', function() {
-        clearTimeout(resizeTimer);
-        resizeTimer = setTimeout(reorderHeroElements, 100);
-      });
-      document.body.classList.add('loaded');
-      
-      // Intersection Observer for scroll animations
-      const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-      };
+  function tell(key) {
+    const a = answers[key], row = el('div', { className: 'row' });
+    if (a.u) row.append(el('a', { href: GH + a.u, textContent: a.n }));
+    if (a.x) { const b = el('button', { type: 'button', className: 'link', textContent: a.x }); b.onclick = () => { fair = !fair; go('couriers'); said.querySelector('button').focus({ preventScroll: true }); }; row.append(b); }
+    if (now !== 'mess') { const b = el('button', { type: 'button', className: 'link', textContent: 'Mess it up again' }); b.onclick = () => go('mess'); row.append(b); }
+    said.replaceChildren(el('b', { textContent: a.b }), el('p', { textContent: a.p }), row);
+    cv.setAttribute('aria-label', a.b);
+  }
 
-      const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible', 'fade-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, observerOptions);
+  function go(name) {
+    now = name; if (name !== 'couriers') fair = false;
+    buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.q === name));
+    tell(fair ? 'fair' : name); aim(still);
+  }
 
-      // Observe all sections with the 'section' class
-      document.querySelectorAll('section').forEach(section => {
-        observer.observe(section);
-      });
+  function size() {
+    const w = cv.clientWidth, h = cv.clientHeight, k = Math.min(devicePixelRatio || 1, 2);
+    if (w === W && h === H) return;
+    W = w; H = h; cv.width = w * k; cv.height = h * k; cx.setTransform(k, 0, 0, k, 0, 0); aim(true);
+  }
 
-      // Make project cards fully clickable
-      document.querySelectorAll('.card-link').forEach(link => {
-        link.addEventListener('click', function(e) {
-          // Only trigger if the click wasn't on a button or link inside the card
-          if (e.target.tagName !== 'A' && e.target.tagName !== 'BUTTON') {
-            const detailsLink = this.closest('.card').querySelector('.card-cta a:last-child');
-            if (detailsLink) {
-              detailsLink.click();
-            }
-          }
-        });
-      });
-
-      // Add keyboard navigation to cards
-      document.querySelectorAll('.card').forEach(card => {
-        card.setAttribute('tabindex', '0');
-        card.addEventListener('keydown', function(e) {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            const detailsLink = this.querySelector('.card-cta a:last-child');
-            if (detailsLink) {
-              detailsLink.click();
-            }
-          }
-        });
-      });
-
-      // Back to top button functionality
-      const backToTop = document.createElement('button');
-      backToTop.innerHTML = '<i class="fas fa-arrow-up"></i>';
-      backToTop.setAttribute('aria-label', 'Back to top');
-      backToTop.style.position = 'fixed';
-      backToTop.style.bottom = '30px';
-      backToTop.style.right = '30px';
-      backToTop.style.width = '50px';
-      backToTop.style.height = '50px';
-      backToTop.style.borderRadius = '50%';
-      backToTop.style.background = 'var(--accent)';
-      backToTop.style.color = '#041022';
-      backToTop.style.border = 'none';
-      backToTop.style.cursor = 'pointer';
-      backToTop.style.display = 'none';
-      backToTop.style.justifyContent = 'center';
-      backToTop.style.alignItems = 'center';
-      backToTop.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
-      backToTop.style.transition = 'all 0.3s ease';
-      backToTop.style.zIndex = '99';
-      
-      backToTop.addEventListener('mouseover', () => {
-        backToTop.style.transform = 'translateY(-3px)';
-        backToTop.style.boxShadow = '0 6px 16px rgba(0, 0, 0, 0.2)';
-      });
-      
-      backToTop.addEventListener('mouseout', () => {
-        backToTop.style.transform = 'translateY(0)';
-        backToTop.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
-      });
-      
-      backToTop.addEventListener('click', () => {
-        window.scrollTo({
-          top: 0,
-          behavior: 'smooth'
-        });
-      });
-      
-      document.body.appendChild(backToTop);
-      
-      window.addEventListener('scroll', () => {
-        if (window.pageYOffset > 300) {
-          backToTop.style.display = 'flex';
-        } else {
-          backToTop.style.display = 'none';
-        }
-      });
-    });
-  </script>
-
-  <!-- Project Modal -->
-  <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="project-modal-title" aria-modal="true">
-    <div class="modal__backdrop" data-close></div>
-    <div class="modal__panel" role="document">
-      <button class="modal__close" aria-label="Close" data-close>&times;</button>
-      <h2 id="project-modal-title" class="modal__title"></h2>
-      <div class="modal__meta">
-        <span id="project-modal-tools" class="modal__tools"></span>
-      </div>
-      <div id="project-modal-body" class="modal__content"></div>
-      <p class="modal__repo">
-        <a id="project-modal-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn primary">
-          <i class="fab fa-github" style="margin-right: 8px;"></i>View on GitHub
-        </a>
-      </p>
-    </div>
-  </div>
-
-  <script>
-    // Modal functionality
-    document.addEventListener('DOMContentLoaded', () => {
-      const modal = document.getElementById('project-modal');
-      const modalTitle = document.getElementById('project-modal-title');
-      const modalTools = document.getElementById('project-modal-tools');
-      const modalBody = document.getElementById('project-modal-body');
-      const modalRepo = document.getElementById('project-modal-repo');
-      const closeButtons = document.querySelectorAll('[data-close]');
-      // Get all detail buttons, including those loaded dynamically
-      function getDetailButtons() {
-        return document.querySelectorAll('.details-btn, .btn.details-btn');
-      }
-      
-      let detailButtons = getDetailButtons();
-      
-      // Open modal with project details
-      function openModal(projectCard) {
-        modalTitle.textContent = projectCard.dataset.title;
-        modalTools.textContent = projectCard.dataset.tools || '';
-        modalBody.innerHTML = projectCard.dataset.summary || '';
-        
-        // Set the repository link
-        const repo = projectCard.dataset.repo;
-        
-        if (repo) {
-          modalRepo.style.display = 'inline-flex';
-          
-          if (repo !== '#') {
-            // For valid repository links
-            modalRepo.href = repo;
-            modalRepo.target = '_blank';
-            modalRepo.rel = 'noopener noreferrer';
-            
-            // Ensure the link works by removing any existing click handlers
-            const newLink = modalRepo.cloneNode(true);
-            modalRepo.parentNode.replaceChild(newLink, modalRepo);
-            modalRepo = newLink;
-          } else {
-            // For '#' links, show the button but make it non-functional
-            modalRepo.href = '#';
-            modalRepo.onclick = function(e) {
-              e.preventDefault();
-              return false;
-            };
-          }
-        } else {
-          // Only hide if there's no repo attribute at all
-          modalRepo.style.display = 'none';
-        }
-        
-        // Show modal
-        modal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-        
-        // Focus trap
-        const focusable = modal.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])');
-        const firstFocusable = focusable[0];
-        const lastFocusable = focusable[focusable.length - 1];
-        
-        firstFocusable.focus();
-        
-        function handleKeyDown(e) {
-          if (e.key === 'Escape') closeModal();
-          if (e.key !== 'Tab') return;
-          
-          if (e.shiftKey) {
-            if (document.activeElement === firstFocusable) {
-              e.preventDefault();
-              lastFocusable.focus();
-            }
-          } else {
-            if (document.activeElement === lastFocusable) {
-              e.preventDefault();
-              firstFocusable.focus();
-            }
-          }
-        }
-        
-        modal._keyDownHandler = handleKeyDown;
-        document.addEventListener('keydown', handleKeyDown);
-      }
-      
-      // Close modal
-      function closeModal() {
-        modal.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-        document.removeEventListener('keydown', modal._keyDownHandler);
-      }
-      
-      // Function to initialize modal buttons
-      function initModalButtons() {
-        detailButtons = getDetailButtons();
-        detailButtons.forEach(btn => {
-          // Remove existing listeners to prevent duplicates
-          btn.removeEventListener('click', handleDetailsClick);
-          btn.addEventListener('click', handleDetailsClick);
-        });
-      }
-      
-      // Handle details button click
-      function handleDetailsClick(e) {
-        e.preventDefault();
-        const projectCard = this.closest('.card');
-        if (projectCard) openModal(projectCard);
-      }
-      
-      // Initialize buttons on load
-      initModalButtons();
-      
-      // Re-initialize buttons when the DOM changes (for dynamically loaded content)
-      const observer = new MutationObserver(() => {
-        initModalButtons();
-      });
-      
-      observer.observe(document.body, {
-        childList: true,
-        subtree: true
-      });
-      
-      closeButtons.forEach(btn => {
-        btn.addEventListener('click', closeModal);
-      });
-      
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal || e.target.matches('[data-close]')) {
-          closeModal();
-        }
-      });
-    });
-  </script>
+  buttons.forEach(b => b.onclick = () => { if (now === b.dataset.q && !fair) return; fair = false; go(b.dataset.q); });
+  addEventListener('resize', size);
+  size(); tell('mess');
+  if (document.fonts) document.fonts.ready.then(() => still && aim(true));
+  const start = new URLSearchParams(location.search).get('q');
+  if (start && layouts[start]) { fair = location.search.includes('fair'); now = start; go(start); aim(true); }
+  if (!still) (function loop(t) { draw(t || performance.now()); requestAnimationFrame(loop); })();
+})();
+</script>
 </body>
 </html>
